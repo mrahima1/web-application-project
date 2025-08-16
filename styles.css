@@ -1,0 +1,28 @@
+
+
+input{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 2px solid pink;
+    background-color: peachpuff ;
+    color: black;
+
+}
+
+input [type=submit]{
+    width: 100%;
+    background-color: deepskyblue;
+    border: navy;
+    color: black;
+    padding: 16px 32px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+h2{
+    text-align: center;
+}
+
